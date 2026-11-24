@@ -5,7 +5,6 @@ import { useAuth } from '../context/AuthContext';
 import { REGIONES_Y_COMUNAS } from '../data/regionesYComunas';
 import { validarRunChileno, formatearRun, validarDominioCorreo } from '../lib/validaciones';
 
-const inputStyle = { backgroundColor: '#fdf6e2', color: '#212529' };
 
 const inicial = {
   run: '', nombre: '', apellidos: '', correo: '', confirmarCorreo: '',
