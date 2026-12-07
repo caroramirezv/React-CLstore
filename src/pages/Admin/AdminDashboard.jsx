@@ -7,9 +7,9 @@ import { aResultado } from '../../api/http';
 import { formatoCLP } from '../../lib/validaciones';
 
 const CATEGORIA_LABELS = {
-  componentes: 'Componentes',
-  consolas: 'Consolas',
-  perifericos: 'Periféricos',
+  accion: 'Acción & Aventura',
+  rpg: 'RPG',
+  deportes: 'Deportes & Carreras',
 };
 
 export default function AdminDashboard() {
