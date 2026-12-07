@@ -29,7 +29,7 @@ export default function Nosotros() {
         </div>
 
         <p className="fs-4">
-          Somos una tienda especializada en productos tecnológicos, dedicada a ofrecer una amplia variedad de
+          Somos una tienda especializada videojuegos, dedicada a ofrecer una amplia variedad de
           equipos y accesorios al mejor precio del mercado.
         </p>
         <p className="fs-4">

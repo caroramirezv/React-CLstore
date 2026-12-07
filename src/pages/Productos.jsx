@@ -6,9 +6,9 @@ import ProductCard from '../components/ProductCard';
 // Filtros por defecto; se reemplazan por las categorías de ms-categoria cuando responde.
 const FILTROS = [
   { valor: 'all', etiqueta: 'Todos' },
-  { valor: 'componentes', etiqueta: 'Componentes' },
-  { valor: 'consolas', etiqueta: 'Consolas & Laptops' },
-  { valor: 'perifericos', etiqueta: 'Periféricos & Monitores' },
+  { valor: 'accion', etiqueta: 'Acción & Aventura' },
+  { valor: 'rpg', etiqueta: 'RPG' },
+  { valor: 'deportes', etiqueta: 'Deportes & Carreras' },
 ];
 
 export default function Productos() {

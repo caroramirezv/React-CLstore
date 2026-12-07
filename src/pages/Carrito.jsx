@@ -42,7 +42,7 @@ export default function Carrito() {
                       return (
                         <tr key={it.producto_id}>
                           <td>
-                            <div className="d-flex align-items-center">
+                            <div className="cart-item-info">
                               <img src={p.imagen} className="cart-item-thumb" alt={p.nombre} />
                               <span className="cart-item-name">{p.nombre}</span>
                             </div>

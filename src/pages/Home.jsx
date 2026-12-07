@@ -36,13 +36,13 @@ export default function Home() {
 
           <div className="carousel-item">
             <Link
-              to="/productos?categoria=Componentes"
+              to="/productos?categoria=accion"
               className="d-block"
             >
               <img
                 src="/img/Carrusel2.png"
                 className="d-block w-100 carousel-banner-img"
-                alt="Ir a productos de la categoría Componentes"
+                alt="Ir a videojuegos de Acción"
               />
             </Link>
           </div>
@@ -91,7 +91,7 @@ export default function Home() {
             type="button"
             data-bs-target="#carouselHome"
             data-bs-slide-to="1"
-            aria-label="Mostrar componentes"
+            aria-label="Mostrar videojuegos"
           />
           <button
             type="button"
