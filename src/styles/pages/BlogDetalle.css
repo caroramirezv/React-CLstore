@@ -1,8 +1,23 @@
-/* Artículo */
-body:has(article) article { max-width: 850px; margin-inline: auto; line-height: 1.85; }
-body:has(article) article img { max-width: 100%; border-radius: 18px; margin-block: 1.5rem; }
+/* Artículo - Lectura editorial */
+body:has(article) article {
+  max-width: 820px;
+  margin-inline: auto;
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 22px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 12px 32px -12px rgba(15, 23, 42, 0.06);
+}
 
-/* Corrección de visibilidad de los párrafos del artículo */
+body:has(article) article img {
+  width: 100%;
+  max-height: 440px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-block: 1.75rem;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
 article,
 article p,
 article span,
@@ -11,19 +26,24 @@ article li {
   color: #334155 !important;
   -webkit-text-fill-color: #334155 !important;
   opacity: 1 !important;
-  font-size: 1.05rem;
-  line-height: 1.85;
+  font-size: 1.08rem;
+  line-height: 1.9;
 }
 
 article h1,
 article h2,
 article h3,
-article h4,
-article h5,
-article h6 {
+article h4 {
   color: #0f172a !important;
   -webkit-text-fill-color: #0f172a !important;
-  font-weight: 700;
-  margin-top: 1.5rem;
-  margin-bottom: 0.75rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  margin-top: 2rem;
+  margin-bottom: 0.85rem;
+}
+
+@media (max-width: 768px) {
+  body:has(article) article {
+    padding: 1.5rem;
+  }
 }

@@ -1,17 +1,23 @@
-    body:has(#registro-run) .container.my-5 h1 { color: var(--cl-ink) !important; }
-
-body:has(#registro-run) .container.my-5 form {
-  background: #fff !important;
-  color: var(--cl-ink) !important;
-  border: 1px solid var(--cl-border);
-  border-top: 4px solid var(--cl-blue) !important;
-  border-radius: 18px !important;
+/* Compartido para Auth (Login y Registro) */
+.auth-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-top: 4px solid #2563eb;
+  border-radius: 20px;
+  padding: 2.25rem;
+  box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.08);
 }
 
-body:has(#registro-run) .container.my-5 form small.text-white-50 { color: var(--cl-muted) !important; }
+.auth-card .form-control,
+.auth-card .form-select {
+  min-height: 46px;
+  border-radius: 10px;
+  border-color: #cbd5e1;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
 
-body:has(#registro-run) .container.my-5 form .text-light { color: var(--cl-muted) !important; }
-body:has(#registro-run) .container.my-5 form a.text-warning { color: var(--cl-blue) !important; }
-
-body:has(#registro-run) .container.my-5 .form-control,
-body:has(#registro-run) .container.my-5 .form-select { min-height: 44px; }
+.auth-card .form-control:focus,
+.auth-card .form-select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3.5px rgba(37, 99, 235, 0.15);
+}

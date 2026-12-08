@@ -1,3 +1,21 @@
 /* Resumen y comprobante */
-body:has(.fa-circle-check) .container.my-5, body:has(.fa-circle-xmark) .container.my-5 { max-width: 900px; }
-body:has(.fa-circle-check) .card, body:has(.fa-circle-xmark) .card { border: 1px solid var(--cl-border); box-shadow: 0 18px 50px rgba(15,23,42,.07) !important; }
+body:has(.fa-circle-check) .container.my-5,
+body:has(.fa-circle-xmark) .container.my-5 {
+  max-width: 860px;
+}
+
+body:has(.fa-circle-check) .card,
+body:has(.fa-circle-xmark) .card {
+  border: 1px solid #e2e8f0;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px -15px rgba(15, 23, 42, 0.1) !important;
+}
+
+body:has(.fa-circle-check) .fa-circle-check {
+  filter: drop-shadow(0 6px 16px rgba(22, 163, 74, 0.25));
+}
+
+body:has(.fa-circle-xmark) .fa-circle-xmark {
+  filter: drop-shadow(0 6px 16px rgba(220, 38, 38, 0.25));
+}

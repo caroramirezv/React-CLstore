@@ -1,17 +1,25 @@
 /* Nosotros */
-body:has(#carouselNosotros) .content-body { max-width: 1180px; }
-#carouselNosotros { border: 1px solid var(--cl-border); }
+body:has(#carouselNosotros) .content-body {
+  max-width: 1180px;
+}
+
+#carouselNosotros {
+  border: 1px solid var(--cl-border, #e2e8f0);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 16px 36px -14px rgba(15, 23, 42, 0.12);
+}
 
 body:has(#carouselNosotros) h1,
 body:has(#carouselNosotros) h2,
 body:has(#carouselNosotros) h3,
 body:has(#carouselNosotros) h4 {
-  color: #172033 !important;
-  -webkit-text-fill-color: #172033 !important;
-  letter-spacing: -.035em;
+  color: #0f172a !important;
+  -webkit-text-fill-color: #0f172a !important;
+  font-weight: 800;
+  letter-spacing: -0.035em;
 }
 
-/* Visibilidad forzada para párrafos y la dirección ("Encuéntranos en:") */
 body:has(#carouselNosotros) .content-body p,
 body:has(#carouselNosotros) .content-body address,
 body:has(#carouselNosotros) .content-body span:not(.badge):not(.btn *),
@@ -22,6 +30,16 @@ body:has(#carouselNosotros) .content-body div:not(.carousel-caption):not(.btn) {
 }
 
 body:has(#carouselNosotros) .content-body p {
-  font-size: 1.08rem;
-  line-height: 1.9;
+  font-size: 1.06rem;
+  line-height: 1.85;
+}
+
+body:has(#carouselNosotros) .content-body address {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid var(--cl-blue, #2563eb);
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  font-style: normal;
+  font-weight: 500;
 }

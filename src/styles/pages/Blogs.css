@@ -1,21 +1,42 @@
-/* Blog */
-body:has(a[href^="/blogs/"]) .container.my-5 { max-width: 1260px; }
-body:has(a[href^="/blogs/"]) .card { overflow: hidden; }
-
-/* Corrección de visibilidad del texto en las tarjetas de blogs */
-.card .card-body p,
-.card .card-text,
-.card p,
-.card span {
-  color: #334155 !important;
-  -webkit-text-fill-color: #334155 !important;
-  opacity: 1 !important;
-  font-size: 0.95rem;
-  line-height: 1.6;
+/* Blog - Listado */
+body:has(a[href^="/blogs/"]) .container.my-5 {
+  max-width: 1260px;
 }
 
-.card h1, .card h2, .card h3, .card h4, .card h5, .card .card-title {
+body:has(a[href^="/blogs/"]) .card {
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 18px !important;
+  overflow: hidden;
+  background: #ffffff !important;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+body:has(a[href^="/blogs/"]) .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 34px -12px rgba(15, 23, 42, 0.12) !important;
+}
+
+body:has(a[href^="/blogs/"]) .card img {
+  height: 210px;
+  object-fit: cover;
+}
+
+body:has(a[href^="/blogs/"]) .card .card-body p,
+body:has(a[href^="/blogs/"]) .card .card-text {
+  color: #475569 !important;
+  -webkit-text-fill-color: #475569 !important;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+body:has(a[href^="/blogs/"]) .card h1,
+body:has(a[href^="/blogs/"]) .card h2,
+body:has(a[href^="/blogs/"]) .card h3,
+body:has(a[href^="/blogs/"]) .card h4,
+body:has(a[href^="/blogs/"]) .card h5,
+body:has(a[href^="/blogs/"]) .card .card-title {
   color: #0f172a !important;
   -webkit-text-fill-color: #0f172a !important;
-  font-weight: 700;
+  font-weight: 800;
+  line-height: 1.35;
 }

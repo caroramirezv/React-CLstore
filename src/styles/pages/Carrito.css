@@ -1,52 +1,67 @@
-/* 5. Producto: imagen + nombre */
-.cart-item-info {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  min-width: 240px;
+/* src/styles/pages/Carrito.css */
+.cart-item-row {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 1rem;
+  margin-bottom: 0.85rem;
+  transition: border-color 0.2s ease;
+}
+
+.cart-item-row:hover {
+  border-color: #cbd5e1;
 }
 
 .cart-item-thumb {
-  width: 60px;
-  height: 90px;
-  object-fit: cover;
-  border-radius: 8px;
-  flex-shrink: 0;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  background: #f8fafc;
+  padding: 6px;
+  border-radius: 10px;
+  border: 1px solid #f1f5f9;
 }
 
-.cart-item-name {
-  font-weight: 600;
-  font-size: 0.95rem;
-  color: #0f172a;
-  line-height: 1.3;
-}
-
-/* 6. Precios */
-.cart-item-price,
-.cart-item-subtotal {
-  white-space: nowrap;
-}
-
-.cart-item-subtotal {
-  font-weight: 700;
-}
-
-/* 7. Control de cantidad */
 .qty-control {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 999px;
+  padding: 3px;
+}
+
+.qty-control button {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: none;
+  background: #ffffff;
+  color: #0f172a;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+  transition: background 0.15s ease;
+}
+
+.qty-control button:hover:not(:disabled) {
+  background: #e2e8f0;
 }
 
 .qty-value {
-  min-width: 24px;
+  min-width: 32px;
   text-align: center;
   font-weight: 700;
+  font-size: 0.95rem;
+  color: #0f172a;
 }
 
-/* 8. Resumen del pedido */
 .card-summary {
   position: sticky;
-  top: 90px;
+  top: 96px;
+  border-radius: 18px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 12px 28px -8px rgba(15, 23, 42, 0.08);
 }

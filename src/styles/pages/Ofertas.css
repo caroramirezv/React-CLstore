@@ -1,3 +1,19 @@
 /* Ofertas */
-body:has(.fa-tags) .container.my-5 > .text-center { padding: 2rem 1rem; border-radius: 22px; background: linear-gradient(135deg,#fff1f2,#fff 68%); margin-bottom: 2rem !important; }
-body:has(.fa-tags) .container.my-5 h1 { color: #172033; letter-spacing: -.04em; }
+body:has(.fa-tags) .container.my-5 > .text-center {
+  padding: 2.75rem 1.5rem;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 45%, #ffffff 100%);
+  border: 1px solid #fecdd3;
+  box-shadow: 0 12px 30px -12px rgba(225, 29, 72, 0.12);
+  margin-bottom: 2.5rem !important;
+}
+
+body:has(.fa-tags) .container.my-5 h1 {
+  color: #0f172a;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+body:has(.fa-tags) .container.my-5 .fa-tags {
+  color: #e11d48;
+}

@@ -1,3 +1,23 @@
-/* Inicio de sesión */
-.container.my-5 .col-lg-6 form { background: #fff !important; color: #172033 !important; border: 1px solid var(--cl-border); border-top: 4px solid var(--cl-blue) !important; border-radius: 18px !important; }
-.container.my-5 .col-lg-6 form .form-control { min-height: 48px; }
+/* Compartido para Auth (Login y Registro) */
+.auth-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-top: 4px solid #2563eb;
+  border-radius: 20px;
+  padding: 2.25rem;
+  box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.08);
+}
+
+.auth-card .form-control,
+.auth-card .form-select {
+  min-height: 46px;
+  border-radius: 10px;
+  border-color: #cbd5e1;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.auth-card .form-control:focus,
+.auth-card .form-select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3.5px rgba(37, 99, 235, 0.15);
+}

@@ -1,4 +1,150 @@
-/* Pie de página */
-footer { background: #111827 !important; color: #cbd5e1 !important; border-top: 3px solid var(--cl-blue); padding: 2.5rem 0; }
-footer a { color: #e2e8f0; text-decoration: none; }
-footer a:hover { color: #60a5fa; }
+/* Pie de página completo - CLstore */
+.cl-footer {
+  background-color: #0f172a;
+  color: #cbd5e1;
+  border-top: 3px solid var(--cl-blue, #2563eb);
+  font-size: 0.94rem;
+}
+
+.text-slate-400 {
+  color: #94a3b8;
+}
+
+/* 1. Barra superior de confianza */
+.footer-trust-bar {
+  background-color: #1e293b;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 1.5rem 0;
+}
+
+.trust-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(37, 99, 235, 0.16);
+  color: #60a5fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+/* 2. Cuerpo principal */
+.footer-main {
+  padding: 3.25rem 0 2.75rem;
+}
+
+.footer-brand {
+  text-decoration: none;
+}
+
+.brand-badge {
+  background: var(--cl-blue, #2563eb);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 0.95rem;
+  padding: 0.3rem 0.55rem;
+  border-radius: 8px;
+  letter-spacing: -0.03em;
+}
+
+.footer-desc {
+  color: #94a3b8;
+  line-height: 1.65;
+  font-size: 0.92rem;
+}
+
+/* Botones sociales */
+.social-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.social-btn:hover {
+  background: var(--cl-blue, #2563eb);
+  border-color: var(--cl-blue, #2563eb);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Títulos y listas de enlaces */
+.footer-heading {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 1.15rem;
+}
+
+.footer-links li {
+  margin-bottom: 0.65rem;
+}
+
+.footer-links a {
+  color: #94a3b8;
+  text-decoration: none;
+  transition: color 0.2s ease, padding-left 0.2s ease;
+  display: inline-block;
+}
+
+.footer-links a:hover {
+  color: #60a5fa;
+  padding-left: 4px;
+}
+
+/* Lista de contacto */
+.footer-contact li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  margin-bottom: 0.8rem;
+  color: #94a3b8;
+  font-size: 0.92rem;
+}
+
+.footer-contact li i {
+  color: #60a5fa;
+  margin-top: 0.25rem;
+  width: 16px;
+  text-align: center;
+}
+
+.footer-contact a {
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-contact a:hover {
+  color: #60a5fa;
+}
+
+/* 3. Barra inferior y métodos de pago */
+.footer-bottom {
+  background-color: #090d16;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  padding: 1.25rem 0;
+}
+
+.payment-badge {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #e2e8f0;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.3rem 0.65rem;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+}
